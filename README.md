@@ -1,18 +1,18 @@
 # 莲印 LianMark · Windows 光遇徽章助手
 
-一个用来在 **PC 版《光·遇》**里通过徽章链接使用徽章的 Windows 小工具。不需要 NFC 读写器，也不需要手机。
+一个用来在 **PC 版《光·遇》** 里通过徽章链接使用徽章的 Windows 小工具。不需要 NFC 读写器，也不需要手机。
 
 > [!WARNING]
 > **这是非官方、免费的第三方工具。它会修改游戏进程，可能违反游戏用户协议，并存在账号被检测、警告或封禁的风险。请先阅读[风险说明](./风险说明.md)，建议先用小号验证。继续使用即表示你已知情并自行承担风险。**
 
 ## 下载
 
-本仓库只发布编译好的程序与说明文档，**不包含源代码、DLL、构建脚本或开发资源**。请根据自己游玩的客户端选择，两个版本不能混用：
+本仓库只发布编译好的程序与说明文档，**不包含源代码、DLL、构建脚本或开发资源**。两个程序放在本仓库的 Releases → v2.0.22 中，文档放在仓库文件区。请根据自己游玩的客户端选择，两个版本不能混用：
 
 | 适用客户端 | 程序文件 | 大小 |
 |---|---|---:|
-| **网易版**（FeverGames 国服） | [LianMark-网易版-WebUI.exe](./LianMark-网易版-WebUI.exe) | 32,497,468 字节 |
-| **全球服**（Steam 国际服） | [LianMark-全球服-WebUI.exe](./LianMark-全球服-WebUI.exe) | 32,582,079 字节 |
+| **网易版**（FeverGames 国服） | [LianMark-NetEase-WebUI.exe](https://github.com/lian004591-lang/LianMark/releases/download/v2.0.22/LianMark-NetEase-WebUI.exe) | 32,497,468 字节 |
+| **全球服**（Steam 国际服） | [LianMark-Global-WebUI.exe](https://github.com/lian004591-lang/LianMark/releases/download/v2.0.22/LianMark-Global-WebUI.exe) | 32,582,079 字节 |
 
 当前发布的是 **v2.0.22 WebUI 版**的编译程序（上传日期：2026-12-30）。
 
@@ -22,14 +22,14 @@
 
 | 程序 | SHA-256 |
 |---|---|
-| `LianMark-网易版-WebUI.exe` | `38aeb63784ff43c54b659130d79e737c37d063f9b7cb0faf6ce79b0b10a97e1f` |
-| `LianMark-全球服-WebUI.exe` | `0d61877aafec9fbef389086d9f3423c2ab8fd18a0e23ac48651232b9b001c6a6` |
+| `LianMark-NetEase-WebUI.exe` | `38aeb63784ff43c54b659130d79e737c37d063f9b7cb0faf6ce79b0b10a97e1f` |
+| `LianMark-Global-WebUI.exe` | `0d61877aafec9fbef389086d9f3423c2ab8fd18a0e23ac48651232b9b001c6a6` |
 
 PowerShell 校验示例：
 
 ```powershell
-Get-FileHash -LiteralPath '.\LianMark-网易版-WebUI.exe' -Algorithm SHA256
-Get-FileHash -LiteralPath '.\LianMark-全球服-WebUI.exe' -Algorithm SHA256
+Get-FileHash -LiteralPath '.\LianMark-NetEase-WebUI.exe' -Algorithm SHA256
+Get-FileHash -LiteralPath '.\LianMark-Global-WebUI.exe' -Algorithm SHA256
 ```
 
 ## 它是什么
